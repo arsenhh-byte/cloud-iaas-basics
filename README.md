@@ -3,8 +3,7 @@
 #### "Cloud Basics"
 
 #### 1. Copied the repository and made sure node was running 
-<img width="374" height="56" alt="node running" src="https://github.com/user-attachments/assets/cbc6bbd9-72c6-4219-9ed4-eb2fc8c01cce" />
-
+<img width="877" height="268" alt="npm installed" src="https://github.com/user-attachments/assets/946e6bd9-2af7-4ec4-9ed9-9c50c8f826ce" />
 
 #### 2. Copied the File to the droplet
 <img width="769" height="130" alt="scp of the package json" src="https://github.com/user-attachments/assets/c7ed5a34-ed7f-4720-908c-74d2e558c4aa" />
